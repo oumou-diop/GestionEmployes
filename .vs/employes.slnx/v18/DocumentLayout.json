@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Downloads\\employes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\Downloads\\employes\\employes\\db.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:employes\\db.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\Downloads\\employes\\employes\\list.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:employes\\list.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\Downloads\\employes\\employes\\create.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:employes\\create.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\Downloads\\employes\\employes\\update.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:employes\\update.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\source\\repos\\GESTION_SOUTENANCE\\Gestion_Soutenance\\AppSenSoutenance\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "list.php",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\employes\\employes\\list.php",
+              "RelativeDocumentMoniker": "employes\\list.php",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\employes\\employes\\list.php",
+              "RelativeToolTip": "employes\\list.php",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002338|",
+              "WhenOpened": "2026-07-20T19:53:30.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "update.php",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\employes\\employes\\update.php",
+              "RelativeDocumentMoniker": "employes\\update.php",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\employes\\employes\\update.php",
+              "RelativeToolTip": "employes\\update.php",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002338|",
+              "WhenOpened": "2026-07-20T19:53:20.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "db.php",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\employes\\employes\\db.php",
+              "RelativeDocumentMoniker": "employes\\db.php",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\employes\\employes\\db.php",
+              "RelativeToolTip": "employes\\db.php",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002338|",
+              "WhenOpened": "2026-07-20T19:52:25.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\GESTION_SOUTENANCE\\Gestion_Soutenance\\AppSenSoutenance\\App.config",
+              "RelativeDocumentMoniker": "..\\..\\source\\repos\\GESTION_SOUTENANCE\\Gestion_Soutenance\\AppSenSoutenance\\App.config",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\GESTION_SOUTENANCE\\Gestion_Soutenance\\AppSenSoutenance\\App.config",
+              "RelativeToolTip": "..\\..\\source\\repos\\GESTION_SOUTENANCE\\Gestion_Soutenance\\AppSenSoutenance\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAACjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-07-20T19:32:20.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "create.php",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\employes\\employes\\create.php",
+              "RelativeDocumentMoniker": "employes\\create.php",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\employes\\employes\\create.php",
+              "RelativeToolTip": "employes\\create.php",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002338|",
+              "WhenOpened": "2026-07-20T19:28:36.309Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
