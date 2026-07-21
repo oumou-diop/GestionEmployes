@@ -1,0 +1,151 @@
+﻿<Window x:Class="GestionEmployes3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gestion Employés" Height="650" Width="850"
+        Background="#F4F6F8" FontFamily="Segoe UI">
+
+    <Window.Resources>
+        <!-- Style des boutons -->
+        <Style x:Key="BaseButton" TargetType="Button">
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Padding" Value="15,8"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" CornerRadius="6" Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="BtnAjouter" TargetType="Button" BasedOn="{StaticResource BaseButton}">
+            <Setter Property="Background" Value="#2E7D32"/>
+        </Style>
+        <Style x:Key="BtnModifier" TargetType="Button" BasedOn="{StaticResource BaseButton}">
+            <Setter Property="Background" Value="#1565C0"/>
+        </Style>
+        <Style x:Key="BtnSupprimer" TargetType="Button" BasedOn="{StaticResource BaseButton}">
+            <Setter Property="Background" Value="#C62828"/>
+        </Style>
+        <Style x:Key="BtnActualiser" TargetType="Button" BasedOn="{StaticResource BaseButton}">
+            <Setter Property="Background" Value="#616161"/>
+        </Style>
+
+        <!-- Style des champs -->
+        <Style TargetType="TextBox">
+            <Setter Property="Padding" Value="8,6"/>
+            <Setter Property="BorderBrush" Value="#CCCCCC"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="FontSize" Value="13"/>
+        </Style>
+        <Style TargetType="DatePicker">
+            <Setter Property="Padding" Value="6"/>
+            <Setter Property="FontSize" Value="13"/>
+        </Style>
+
+        <!-- Style du label -->
+        <Style x:Key="LabelStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Foreground" Value="#333333"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Titre -->
+        <TextBlock Grid.Row="0" Text="Gestion des Employés"
+                   FontSize="24" FontWeight="Bold" Foreground="#1A237E" Margin="0,0,0,15"/>
+
+        <!-- Carte formulaire -->
+        <Border Grid.Row="1" Background="White" CornerRadius="10" Padding="20" Margin="0,0,0,15"
+                BorderBrush="#E0E0E0" BorderThickness="1">
+            <Border.Effect>
+                <DropShadowEffect Color="#000000" Opacity="0.08" BlurRadius="10" ShadowDepth="2"/>
+            </Border.Effect>
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <StackPanel Grid.Row="0" Grid.Column="0" Margin="0,0,15,10">
+                    <TextBlock Text="Nom" Style="{StaticResource LabelStyle}" Margin="0,0,0,4"/>
+                    <TextBox x:Name="txtNom"/>
+                </StackPanel>
+                <StackPanel Grid.Row="0" Grid.Column="1" Margin="0,0,15,10">
+                    <TextBlock Text="Prénom" Style="{StaticResource LabelStyle}" Margin="0,0,0,4"/>
+                    <TextBox x:Name="txtPrenom"/>
+                </StackPanel>
+                <StackPanel Grid.Row="0" Grid.Column="2" Margin="0,0,0,10">
+                    <TextBlock Text="Poste" Style="{StaticResource LabelStyle}" Margin="0,0,0,4"/>
+                    <TextBox x:Name="txtPoste"/>
+                </StackPanel>
+
+                <StackPanel Grid.Row="1" Grid.Column="0" Margin="0,0,15,0">
+                    <TextBlock Text="Salaire" Style="{StaticResource LabelStyle}" Margin="0,0,0,4"/>
+                    <TextBox x:Name="txtSalaire"/>
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="1" Margin="0,0,15,0">
+                    <TextBlock Text="Date d'embauche" Style="{StaticResource LabelStyle}" Margin="0,0,0,4"/>
+                    <DatePicker x:Name="dpDateEmbauche"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Boutons -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,0,0,15">
+            <Button x:Name="btnAjouter" Content="➕ Ajouter" Style="{StaticResource BtnAjouter}" Margin="0,0,10,0" Click="btnAjouter_Click"/>
+            <Button x:Name="btnModifier" Content="✏️ Modifier" Style="{StaticResource BtnModifier}" Margin="0,0,10,0" Click="btnModifier_Click"/>
+            <Button x:Name="btnSupprimer" Content="🗑️ Supprimer" Style="{StaticResource BtnSupprimer}" Margin="0,0,10,0" Click="btnSupprimer_Click"/>
+            <Button x:Name="btnActualiser" Content="🔄 Actualiser" Style="{StaticResource BtnActualiser}" Click="btnActualiser_Click"/>
+        </StackPanel>
+
+        <!-- Tableau -->
+        <Border Grid.Row="3" Background="White" CornerRadius="10" BorderBrush="#E0E0E0" BorderThickness="1">
+            <Border.Effect>
+                <DropShadowEffect Color="#000000" Opacity="0.08" BlurRadius="10" ShadowDepth="2"/>
+            </Border.Effect>
+            <DataGrid x:Name="dgEmployes" Margin="10"
+                      AutoGenerateColumns="True"
+                      IsReadOnly="True"
+                      SelectionMode="Single"
+                      SelectionChanged="dgEmployes_SelectionChanged"
+                      Background="Transparent"
+                      BorderThickness="0"
+                      RowHeight="35"
+                      GridLinesVisibility="Horizontal"
+                      HorizontalGridLinesBrush="#EEEEEE"
+                      HeadersVisibility="Column"
+                      AlternatingRowBackground="#FAFAFA"
+                      FontSize="13">
+                <DataGrid.ColumnHeaderStyle>
+                    <Style TargetType="DataGridColumnHeader">
+                        <Setter Property="Background" Value="#1A237E"/>
+                        <Setter Property="Foreground" Value="White"/>
+                        <Setter Property="FontWeight" Value="SemiBold"/>
+                        <Setter Property="Padding" Value="10,8"/>
+                        <Setter Property="HorizontalContentAlignment" Value="Left"/>
+                    </Style>
+                </DataGrid.ColumnHeaderStyle>
+            </DataGrid>
+        </Border>
+    </Grid>
+</Window>
